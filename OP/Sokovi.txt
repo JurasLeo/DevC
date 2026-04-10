@@ -1,0 +1,4 @@
+Marka      cijena     kolicina     ukupno 
+ Juicy     6.00    2.00     12.00  
+ Bravo     9.00    1.00     9.00  
+Najmanja cijena soka je 6
